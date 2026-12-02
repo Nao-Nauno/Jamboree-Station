@@ -1,0 +1,79 @@
+# This role is based on Yogstation's Network Administrator (yogstation/code/modules/jobs/job_types/network_admin.dm, AGPL-3.0)
+
+- type: job
+  id: NetworkAdmin
+  name: job-name-network-admin
+  playTimeTracker: JobNetworkAdmin
+  requirements:
+  - !type:DepartmentTimeREquirement
+    department: Engineering
+    timem: 2.5h
+  startingGear: NetworkAdminGear
+  icon: "JobIconNetworkAdmin"
+  supervisors: job-supervisors-ce
+  guides: [ Ntsl ]
+  access:
+  - Maintenance
+  - Engineering
+  - External
+  - Telecomms
+  - TelecommsAdmin
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: EngineeringStaff
+
+- type: startingGear
+  id: NetworkAdminGear
+  equipment:
+    id: EngineerPDA
+    ears: ClothingHeadsetEngineering
+    belt: ClothingBeltUtilityEngineering
+    gloves: ClothingHandsGlovesColorBlack
+
+- type: chameleonOutfit
+  id: NetworkAdminChameleonOutfit
+  job: NetworkAdmin
+  equipment:
+    head: ClothingHeadHatHardhatYellow
+    mask: ClothingMaskbreath
+    neck: ClothingNeckScarfStripedOrange
+    outerClothing: CLothingOuterWinterEngi
+    gloves: ClothingHandsGlovesColorBlack
+    shoes: ClothingShoesBootsWork
+
+- type: playTimeTracker
+  id: JobNetworkAdmin
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconNetworkAdmin
+  icon:
+    sprite: /Textures/Interface/Misc/job_icons.rsi
+    state: StationEngineer
+  jobName: job-name-network-admin
+
+- type: entity
+  id: SpawnPointNetworkAdmin
+  parent: SpawnPointJobBase
+  name: network admin
+  components:
+  - type: SpawnPoint
+    job_id: NetworkAdmin
+  - type: Sprite
+    layers:
+    - state: green
+    - state: engineer
+
+- type: roleLoadout
+  id: JobNetworkAdmin
+  groups:
+  - GroupTankHarness
+  - StationEngineerHead
+  - StationEngineerJumpsuit
+  - StationEngineerBackpack
+  - StationEngineerOuterClothing
+  - StationEngineerShoes
+  - SurvivalExtended
+  - Trinkets
+  - GroupSpeciesBreathTool
