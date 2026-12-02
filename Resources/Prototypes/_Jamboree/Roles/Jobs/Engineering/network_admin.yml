@@ -3,11 +3,12 @@
 - type: job
   id: NetworkAdmin
   name: job-name-network-admin
+  description: job-description-network-admin
   playTimeTracker: JobNetworkAdmin
   requirements:
-  - !type:DepartmentTimeREquirement
+  - !type:DepartmentTimeRequirement
     department: Engineering
-    timem: 2.5h
+    time: 2.5h
   startingGear: NetworkAdminGear
   icon: "JobIconNetworkAdmin"
   supervisors: job-supervisors-ce
@@ -36,9 +37,9 @@
   job: NetworkAdmin
   equipment:
     head: ClothingHeadHatHardhatYellow
-    mask: ClothingMaskbreath
+    mask: ClothingMaskBreath
     neck: ClothingNeckScarfStripedOrange
-    outerClothing: CLothingOuterWinterEngi
+    outerClothing: ClothingOuterWinterEngi
     gloves: ClothingHandsGlovesColorBlack
     shoes: ClothingShoesBootsWork
 
