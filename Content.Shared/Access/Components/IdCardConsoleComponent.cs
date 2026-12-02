@@ -77,7 +77,9 @@ public sealed partial class IdCardConsoleComponent : Component
         "Service",
         "Theatre",
         "Robotics", //Goob
-        "Journalism" //Goob
+        "Journalism", //Goob
+        "Telecomms", // Jamboree~
+        "TelecommsAdmin" // Jamboree~
     };
 
     [Serializable, NetSerializable]

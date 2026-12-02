@@ -1,0 +1,7 @@
+- type: accessLevel
+  id: Telecomms
+  name: id-card-access-level-telecomms
+
+- type: accessLevel
+  id: TelecommsAdmin
+  name: id-card-access-level-telecomms-admin

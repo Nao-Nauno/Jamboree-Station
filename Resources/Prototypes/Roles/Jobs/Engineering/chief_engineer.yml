@@ -166,6 +166,8 @@
   - Atmospherics
   - Brig
   - Cryogenics
+  - Telecomms # Jamboree~
+  - TelecommsAdmin # Jamboree~
   special:
   - !type:AddImplantSpecial
     implants: [ MindShieldImplant ]
