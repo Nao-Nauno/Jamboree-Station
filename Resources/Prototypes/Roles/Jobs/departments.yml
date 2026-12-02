@@ -103,6 +103,7 @@
   - ChiefEngineer
   - StationEngineer
   - TechnicalAssistant
+  - NetworkAdmin # Jamboree~
 
 - type: department
   id: Medical
