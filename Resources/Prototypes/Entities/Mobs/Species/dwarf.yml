@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 nao-nauno <desk.nao@gmail.com>
+#
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 - type: entity
@@ -68,13 +70,91 @@
     hideLayersOnEquip:
     - Hair
     - Snout
+  - type: HumanoidDisplacement # Jamboree~ dwarfism body
+    displacement:
+      sizeMaps:
+        32:
+          sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+          state: dwarfism
+  - type: Hands # Jamboree~ dwarfism hands
+    leftHandDisplacement:
+      sizeMaps:
+        32:
+          sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+          state: dwarfism_hand_left
+    rightHandDisplacement:
+      sizeMaps:
+        32:
+          sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+          state: dwarfism_hand_right
   - type: Inventory
-    femaleDisplacements:
+    femaleDisplacements: { } # Jamboree~ for everyone (not just one gender)
+    displacements: # Jamboree~
       jumpsuit:
         sizeMaps:
           32:
-            sprite: Mobs/Species/Human/displacement.rsi
-            state: jumpsuit-female
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      suitstorage:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      id:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      mask:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      belt:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      eyes:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      gloves:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      head:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      neck:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      back:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      ears:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      shoes:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
   - type: InnateMiningScannerViewer # Frontier
     pingSound: null
     viewRange: 3 # Goob value
@@ -87,10 +167,77 @@
   - type: Sprite #goob edit
 #  - type: ScaleVisuals #goob sliders
 #    scale: 1, 0.8
+  - type: HumanoidDisplacement # Jamboree~ dwarfism body
+    displacement:
+      sizeMaps:
+        32:
+          sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+          state: dwarfism
   - type: Inventory
-    femaleDisplacements:
+    femaleDisplacements: { } # Jamboree~ for every gender
+    displacements: # Jamboree~
       jumpsuit:
         sizeMaps:
           32:
-            sprite: Mobs/Species/Human/displacement.rsi
-            state: jumpsuit-female
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      suitstorage:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      id:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      mask:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      belt:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      eyes:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      gloves:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      head:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      neck:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      back:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      ears:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
+      shoes:
+        sizeMaps:
+          32:
+            sprite: _Jamboree/Mobs/Species/Dwarf/displacement.rsi
+            state: dwarfism
